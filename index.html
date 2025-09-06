@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+  <title>SkillSwap - Connect, Learn, Share Across Generations</title>
+  <meta name="description" content="Age-adaptive skill sharing platform connecting learners and teachers across all generations" />
+  <meta name="author" content="MGX" />
+
+  <meta property="og:title" content="SkillSwap - Generational Learning Platform" />
+  <meta property="og:description" content="Connect, Learn, and Share Skills Across Generations with Age-Adaptive Interface" />
+  <meta property="og:type" content="website" />
+
+  <style>
+    /* Age-adaptive CSS custom properties */
+    :root {
+      --color-primary: #3B82F6;
+      --color-secondary: #6B7280;
+      --color-accent: #10B981;
+      --color-background: #FFFFFF;
+      --color-surface: #F8FAFC;
+      --color-text: #0F172A;
+      --color-textSecondary: #64748B;
+      --color-border: #E2E8F0;
+      --font-family: 'Inter, system-ui, sans-serif';
+    }
+
+    /* Teen theme */
+    body.age-teen {
+      --color-primary: #8B5CF6;
+      --color-secondary: #EC4899;
+      --color-accent: #06B6D4;
+      --color-background: #FAFBFF;
+      --color-surface: #FFFFFF;
+      --font-family: 'Inter, system-ui, sans-serif';
+    }
+
+    body.age-teen.dark {
+      --color-primary: #8B5CF6;
+      --color-secondary: #EC4899;
+      --color-accent: #06B6D4;
+      --color-background: #0F0F23;
+      --color-surface: #1E1B4B;
+      --color-text: #F1F5F9;
+      --color-textSecondary: #94A3B8;
+      --color-border: #374151;
+    }
+
+    /* Young adult theme */
+    body.age-young-adult {
+      --color-primary: #3B82F6;
+      --color-secondary: #6B7280;
+      --color-accent: #10B981;
+      --color-background: #FFFFFF;
+      --color-surface: #F8FAFC;
+      --font-family: 'Inter, system-ui, sans-serif';
+    }
+
+    body.age-young-adult.dark {
+      --color-primary: #3B82F6;
+      --color-secondary: #6B7280;
+      --color-accent: #10B981;
+      --color-background: #0F172A;
+      --color-surface: #1E293B;
+      --color-text: #F8FAFC;
+      --color-textSecondary: #94A3B8;
+      --color-border: #334155;
+    }
+
+    /* Senior theme */
+    body.age-senior {
+      --color-primary: #059669;
+      --color-secondary: #92400E;
+      --color-accent: #DC2626;
+      --color-background: #FFFFFF;
+      --color-surface: #F9FAFB;
+      --font-family: 'Georgia, serif';
+    }
+
+    body.age-senior.dark {
+      --color-primary: #059669;
+      --color-secondary: #7C2D12;
+      --color-accent: #DC2626;
+      --color-background: #1F2937;
+      --color-surface: #374151;
+      --color-text: #F9FAFB;
+      --color-textSecondary: #D1D5DB;
+      --color-border: #4B5563;
+    }
+
+    /* Smooth transitions for theme changes */
+    * {
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    }
+
+    /* Loading animation */
+    .loading-spinner {
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* Age-specific animations */
+    body.age-teen .animate-bounce {
+      animation: bounce 1s infinite;
+    }
+
+    body.age-teen .animate-pulse {
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% {
+        transform: translateY(-25%);
+        animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+      }
+      50% {
+        transform: none;
+        animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+      }
+    }
+
+    @keyframes pulse {
+      50% {
+        opacity: .5;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
